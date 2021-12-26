@@ -1,0 +1,1 @@
+You can easily output shortcuts with this WordPress plugin.
