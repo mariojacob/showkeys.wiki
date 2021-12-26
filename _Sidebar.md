@@ -4,5 +4,6 @@
 
 - [Home](https://github.com/mariojacob/showkeys/wiki/Home)
 - [Shortcodes](https://github.com/mariojacob/showkeys/wiki/Shortcodes)
+- [Screenshots](https://github.com/mariojacob/showkeys/wiki/Screenshots)
 - [Release notes](https://code.urban-base.net/showkeys/release-notes/) (de)
 - [wordpress.org/plugins/showkeys](https://wordpress.org/plugins/showkeys/)
